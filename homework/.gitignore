@@ -1,0 +1,8 @@
+hw08_big_data/homework.csv
+hw08_big_data/homework.parquet
+hw16_covid/owid-covid-data.csv
+hw16_covid/covid_clean.csv
+hw11_etl/data/*.parquet
+hw11_etl/data/*.db
+hw11_etl/data/api_*.json
+__pycache__/

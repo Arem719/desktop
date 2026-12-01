@@ -16,3 +16,6 @@ app/node_modules/
 junit*.xml
 *.swp
 tslint-rules/
+homework.zip
+covid19.zip
+covid_code.zip
